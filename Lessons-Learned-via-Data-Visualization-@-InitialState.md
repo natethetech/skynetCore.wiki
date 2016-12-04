@@ -1,5 +1,3 @@
-***
-
 References to [InitialState.com](www.initialstate.com)
 
 ***
