@@ -20,4 +20,10 @@ Implications:
 ***
 
 # 2016-10-01 Uptime Graphing Shows Script Failure
+Hardware and Daemon uptime data can be priceless! I display both uptime values as both graphs and last-value. Last Value is useful as a number - but graphing is where the real value lies. The shape of the line graph conveys a LOT of information, worthy of its own wiki page someday. For now, this is one of the most visible uses for an uptime graph - unexpected restarts!
 ![Script Failure Causes Line Graph to Drop Suddenly](https://www.dropbox.com/s/bbrewzu7mnsq2k1/2016-10-01_1549%20scriptFail.png?dl=1)
+
+Implications:
+* When the script starts right after dying, an abrupt 'drop' in the line graph to zero will be evident
+* If the script takes some time to start up again, a forward-angled 'tooth' will be visible.
+* If the script is 'flopping,' a sawtooth line will form. This needs its own wiki article, along with other implications/details
